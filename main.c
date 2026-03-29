@@ -1,3 +1,4 @@
+//Adao SIMAO & Paulino FOI JUNIOR
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
