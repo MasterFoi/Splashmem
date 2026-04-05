@@ -10,7 +10,7 @@ LDFLAGS = $(shell pkg-config --libs sdl3) -ldl
 OBJS = main.o game.o render.o
 
 # Liste de tous les bots (bibliothèques dynamiques)
-BOTS = bot_example.so bot_test.so bot_scanner.so bot_spiral.so
+BOTS = p1.so p2.so p3.so p4.so
 
 # Règle par défaut : compile le jeu et tous les bots
 all: $(TARGET) $(BOTS)
@@ -31,17 +31,17 @@ render.o: render.c game_structs.h
 
 # --- Compilation des Bots (Bibliothèques dynamiques .so) ---
 
-bot_example.so: bot_example.c actions.h
-	$(CC) $(CFLAGS) -fPIC -shared bot_example.c -o bot_example.so
+p1.so: p1.c actions.h
+	$(CC) $(CFLAGS) -fPIC -shared p1.c -o p1.so
 
-bot_test.so: bot_test.c actions.h
-	$(CC) $(CFLAGS) -fPIC -shared bot_test.c -o bot_test.so
+p2.so: p2.c actions.h
+	$(CC) $(CFLAGS) -fPIC -shared p2.c -o p2.so
 
-bot_scanner.so: bot_scanner.c actions.h
-	$(CC) $(CFLAGS) -fPIC -shared bot_scanner.c -o bot_scanner.so
+p3.so: p3.c actions.h
+	$(CC) $(CFLAGS) -fPIC -shared p3.c -o p3.so
 
-bot_spiral.so: bot_spiral.c actions.h
-	$(CC) $(CFLAGS) -fPIC -shared bot_spiral.c -o bot_spiral.so
+p4.so: p4.c actions.h
+	$(CC) $(CFLAGS) -fPIC -shared p4.c -o p4.so
 
 # Nettoyage des fichiers temporaires
 clean:

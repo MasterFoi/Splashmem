@@ -1,7 +1,6 @@
 #ifndef ACTIONS_H
 #define ACTIONS_H
 
-// Codes d'actions [cite: 6]
 typedef enum {
     ACTION_STILL = 0,
     ACTION_MOVE_L,
@@ -15,13 +14,23 @@ typedef enum {
     ACTION_TELEPORT_L,
     ACTION_TELEPORT_R,
     ACTION_TELEPORT_U,
-    ACTION_TELEPORT_D
+    ACTION_TELEPORT_D,
+    ACTION_BOMB,       // 13
+    ACTION_FORK,       // 14
+    ACTION_CLEAN,      // 15
+    ACTION_MUTE,       // 16
+    ACTION_SWAP,       // 17
+    ACTION_NUMBER
 } ActionCode;
 
-// Coûts associés [cite: 6]
 #define COST_STILL    1
 #define COST_MOVE     1
 #define COST_TELEPORT 2
 #define COST_DASH     10
+#define COST_BOMB     9
+
+#define COST_CLEAN    40
+#define COST_MUTE     30
+#define COST_SWAP     35
 
 #endif
